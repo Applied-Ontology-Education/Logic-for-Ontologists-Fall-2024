@@ -1,7 +1,4 @@
-# Logic for Ontologists Fall 2024
-
-## Slack Channel
-https://ncorlabswg.slack.com/archives/C07JFAHJ1T5
+# Logic for Ontologists
 
 ## Youtube Channel 
 
@@ -9,7 +6,7 @@ https://ncorlabswg.slack.com/archives/C07JFAHJ1T5
 
 ## Repository Content
 This repository contains the following directories: 
-* **documentation** - Syllabus for the course as well as tutorials for using Git and GitHub in this course and an etiquette guide
+* **documentation** - Tutorials for using Git and GitHub in this course and an etiquette guide
 * **projects** - Six projects, each containing required readings as well as a challenging assignment to be submitted via GitHub
 
 ## Course Overview
